@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Swap - Ứng dụng trao đổi kỹ năng học đường</title>
+    <meta name="description" content="Skill Swap là ứng dụng học tập sáng tạo, nơi sinh viên và học sinh trao đổi kiến thức, kỹ năng và tài liệu ôn tập một cách hiệu quả và bền vững.">
+    <meta name="keywords" content="Skill Swap, trao đổi kỹ năng, học đường, tài liệu ôn tập, ứng dụng học tập, cộng đồng sinh viên, kiến thức">
+    <meta name="author" content="Team Skill Swap">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+
+    <meta property="og:title" content="Skill Swap - Trao đổi kỹ năng học đường">
+    <meta property="og:description" content="Nền tảng giúp bạn tìm kiếm, trao đổi kỹ năng và tài liệu học tập cùng cộng đồng.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.yourdomain.com">
+    <meta property="og:image" content="https://www.yourdomain.com/assets/og-image.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">
+                    <span class="logo-text">Skill<span class="logo-accent">Swap</span></span>
+                </a>
+                <button class="menu-toggle" aria-label="Toggle navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#hero">Trang chủ</a></li>
+                    <li><a href="#idea">Ý tưởng</a></li>
+                    <li><a href="#marketplace">Trao đổi</a></li>
+                    <li><a href="#resources">Tài liệu</a></li>
+                    <li><a href="#auth-modal" class="btn btn-primary" data-modal-trigger="auth-modal">Đăng ký / Đăng nhập</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Trao đổi kỹ năng, mở rộng tương lai.</h1>
+                    <p class="hero-subtitle">
+                        Skill Swap là nền tảng sáng tạo kết nối học sinh, sinh viên để trao đổi kiến thức, kỹ năng và tài liệu học tập.
+                    </p>
+                    <a href="#idea" class="btn btn-primary">Tìm hiểu thêm ✨</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="idea" class="section">
+            <div class="container">
+                <h2 class="section-title">Cách hoạt động</h2>
+                <div class="feature-cards">
+                    <div class="card">
+                        <div class="icon-circle"><i class="fas fa-user-plus"></i></div>
+                        <h3>1. Đăng ký & Kỹ năng</h3>
+                        <p>Tạo hồ sơ và liệt kê các kỹ năng bạn muốn trao đổi, từ Toán, Tiếng Anh đến lập trình, thiết kế.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon-circle"><i class="fas fa-handshake"></i></div>
+                        <h3>2. Ghép cặp thông minh</h3>
+                        <p>Hệ thống tự động gợi ý người học có kỹ năng bạn cần và ngược lại, phù hợp với mục tiêu của bạn.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon-circle"><i class="fas fa-exchange-alt"></i></div>
+                        <h3>3. Trao đổi & Tín chỉ</h3>
+                        <p>Tiến hành trao đổi kiến thức. Sau mỗi phiên, bạn sẽ nhận được "Tín chỉ" để đổi lấy các kỹ năng khác.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon-circle"><i class="fas fa-star"></i></div>
+                        <h3>4. Đánh giá & Cộng đồng</h3>
+                        <p>Đánh giá hiệu quả trao đổi, xây dựng hồ sơ uy tín và đóng góp vào một cộng đồng học tập bền vững.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="marketplace" class="section">
+            <div class="container">
+                <h2 class="section-title">Thị trường kỹ năng</h2>
+                <div class="search-bar">
+                    <input type="text" id="skill-search" placeholder="Tìm kiếm kỹ năng, môn học...">
+                </div>
+                
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Tất cả</button>
+                    <button class="filter-btn" data-filter="Toán">Toán</button>
+                    <button class="filter-btn" data-filter="Ngữ Văn">Ngữ Văn</button>
+                    <button class="filter-btn" data-filter="Anh Văn">Anh Văn</button>
+                    <button class="filter-btn" data-filter="Vật Lý">Vật Lý</button>
+                    <button class="filter-btn" data-filter="Hóa Học">Hóa Học</button>
+                    <button class="filter-btn" data-filter="Sinh Học">Sinh Học</button>
+                </div>
+
+                <div class="user-cards" id="user-cards-container">
+                    </div>
+            </div>
+        </section>
+
+        <section id="resources" class="section">
+            <div class="container">
+                <h2 class="section-title">Tài liệu ôn tập</h2>
+                <div class="resource-buttons">
+                    <a href="https://vietjack.com/" target="_blank" class="resource-btn btn-primary" aria-label="Tài liệu Vietjack">
+                        <i class="fas fa-book-open"></i> Tài liệu Vietjack
+                    </a>
+                    <a href="https://www.vietjack.com/sach-moi/" target="_blank" class="resource-btn btn-primary" aria-label="File PDF sách giáo khoa chương trình mới">
+                        <i class="fas fa-file-pdf"></i> Sách giáo khoa (PDF)
+                    </a>
+                    <a href="https://hochanh.org/" target="_blank" class="resource-btn btn-primary" aria-label="Đề thi, câu hỏi luyện tập">
+                        <i class="fas fa-tasks"></i> Đề thi & Luyện tập
+                    </a>
+                </div>
+                <div class="subject-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-subject="all">Tất cả</button>
+                        <button class="tab-btn" data-subject="Toán">Toán</button>
+                        <button class="tab-btn" data-subject="Ngữ Văn">Ngữ Văn</button>
+                        <button class="tab-btn" data-subject="Tiếng Anh">Tiếng Anh</button>
+                        <button class="tab-btn" data-subject="Hóa">Hóa</button>
+                        <button class="tab-btn" data-subject="Vật Lý">Vật Lý</button>
+                        <button class="tab-btn" data-subject="Sinh">Sinh</button>
+                        <button class="tab-btn" data-subject="Lịch Sử">Lịch Sử</button>
+                        <button class="tab-btn" data-subject="Địa Lý">Địa Lý</button>
+                    </div>
+                    <div class="tab-content" id="resource-content">
+                        </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Skill Swap. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="auth-modal" class="modal" aria-labelledby="auth-modal-title" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <span class="close-btn" data-modal-close="auth-modal">&times;</span>
+            <h3 id="auth-modal-title" class="modal-title">Đăng ký / Đăng nhập</h3>
+            <div class="tab-container">
+                <div class="tab-header">
+                    <button class="tab-link active" onclick="openAuthTab(event, 'login')">Đăng nhập</button>
+                    <button class="tab-link" onclick="openAuthTab(event, 'register')">Đăng ký</button>
+                </div>
+
+                <div id="login" class="tab-panel" style="display:block">
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="login-email">Email</label>
+                            <input type="email" id="login-email" name="email" required>
+                            <div class="error-message" id="login-email-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Mật khẩu</label>
+                            <input type="password" id="login-password" name="password" required>
+                            <div class="error-message" id="login-password-error"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Đăng nhập</button>
+                    </form>
+                </div>
+
+                <div id="register" class="tab-panel">
+                    <form id="register-form">
+                        <div class="form-group">
+                            <label for="register-name">Họ và tên</label>
+                            <input type="text" id="register-name" name="name" required>
+                            <div class="error-message" id="register-name-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-email">Email</label>
+                            <input type="email" id="register-email" name="email" required>
+                            <div class="error-message" id="register-email-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-password">Mật khẩu</label>
+                            <input type="password" id="register-password" name="password" required minlength="6">
+                            <div class="error-message" id="register-password-error"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Đăng ký</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="resource-detail-modal" class="modal" aria-labelledby="resource-detail-title" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <span class="close-btn" data-modal-close="resource-detail-modal">&times;</span>
+            <h3 id="resource-detail-title" class="modal-title">Xem trước tài liệu</h3>
+            <div class="pdf-placeholder">
+                <p>Nội dung xem trước (placeholder tĩnh) cho file PDF sẽ hiển thị tại đây.</p>
+                <p>Đường dẫn: <a id="resource-link" href="#" target="_blank"></a></p>
+                <p>Tính năng này sẽ cần backend để xử lý và hiển thị file thực tế.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyAZQYohyBsTrR26YsYnr8duHpL8CNpCf8I",
+    authDomain: "skill-swap-a01.firebaseapp.com",
+    projectId: "skill-swap-a01",
+    storageBucket: "skill-swap-a01.firebasestorage.app",
+    messagingSenderId: "842750011773",
+    appId: "1:842750011773:web:fd98b397edcfdb9ba1c414",
+    measurementId: "G-0H7GDY8J82"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore.js"></script>
+<script src="js/main.js" type="module"></script>
+</body>
+</html>
